@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette Bleu Marin -->
+    <color name="navy_primary">#0A1128</color>
+    <color name="navy_dark">#001F54</color>
+    <color name="blue_medium">#034078</color>
+    <color name="blue_light">#1282A2</color>
+    <color name="blue_accent">#4EA8DE</color>
+    <color name="white">#FFFFFF</color>
+    <color name="light_gray">#F5F7FA</color>
+    <color name="medium_gray">#E8EEF2</color>
+
+    <!-- Priorités avec dégradé bleu -->
+    <color name="priority_high">#FF4757</color>
+    <color name="priority_medium">#FFA502</color>
+    <color name="priority_low">#2ED573</color>
+
+    <!-- Transparences -->
+    <color name="navy_overlay">#80001F54</color>
+    <color name="blue_light_transparent">#404EA8DE</color>
+</resources>
